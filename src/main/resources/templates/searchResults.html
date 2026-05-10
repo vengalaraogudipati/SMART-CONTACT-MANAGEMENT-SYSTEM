@@ -1,0 +1,26 @@
+<tr th:each="c : ${contacts}">
+
+<td th:text="${c.id}"></td>
+
+<td th:text="${c.name}"></td>
+
+<td th:text="${c.phone}"></td>
+
+<td th:text="${c.email}"></td>
+
+<td>
+
+<a th:href="@{/edit/{id}(id=${c.id})}"
+class="btn btn-warning btn-sm">
+Edit
+</a>
+
+<a th:href="@{/delete/{id}(id=${c.id})}"
+class="btn btn-danger btn-sm"
+onclick="return confirm('Are you sure you want to delete?')">
+Delete
+</a>
+
+</td>
+
+</tr>
